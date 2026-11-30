@@ -16,12 +16,12 @@ window.QUIZ_BANK = {
    "advice": "Your answers suggest you would gain most from learning to read people and decide whom to trust. In Know Who To Trust you learn to observe behaviour clearly, understand what drives people and build relationships you can rely on."
   },
   "updown": {
-   "name": "Handling the Ups and Downs in Life",
-   "advice": "Your answers indicate that managing setbacks, keeping your emotional balance and handling difficult people deserve more attention. This programme helps you understand what pulls your life up and down, and gives you practical ways to handle it."
+   "name": "Personal Stability and Resilience",
+   "advice": "Your answers indicate that managing setbacks, keeping your emotional balance and handling difficult people deserve more attention. Personal Stability and Resilience helps you build inner strength, recover from setbacks and handle life’s challenges more effectively."
   },
   "work": {
-   "name": "Problems of Work",
-   "advice": "Your answers point to friction in how you handle responsibility, communication or follow-through at work. This programme gives you practical ways to deal with people and problems at work with confidence."
+   "name": "Handling Problems at Work",
+   "advice": "Your answers point to friction in how you handle responsibility, communication or follow-through at work. Handling Problems at Work gives you practical ways to deal with people and workplace challenges with confidence."
   }
  },
  "traits": [
