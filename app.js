@@ -107,7 +107,7 @@
       if(t.area!==cur){if(cur!==null)g+=band_(cur,start,i);cur=t.area;start=i}
       if(i===n-1)g+=band_(cur,start,n);
     });
-    function band_(a,s,e){return '<rect x="'+(L+sw*s).toFixed(1)+'" y="'+T+'" width="'+(sw*(e-s)).toFixed(1)+'" height="'+pw+'" fill="'+AC[a]+'"/><text x="'+(L+sw*(s+e)/2).toFixed(1)+'" y="'+(T-14)+'" text-anchor="middle" fill="#e2be78" font-size="12" font-weight="800" letter-spacing="1" font-family="Manrope,sans-serif">'+esc(areaName(a).toUpperCase().replace("HANDLING THE ","").replace("PROBLEMS OF WORK","WORK").replace("KNOW WHO TO TRUST","TRUST").replace("UPS AND DOWNS IN LIFE","UPS AND DOWNS"))+'</text>'}
+    function band_(a,s,e){return '<rect x="'+(L+sw*s).toFixed(1)+'" y="'+T+'" width="'+(sw*(e-s)).toFixed(1)+'" height="'+pw+'" fill="'+AC[a]+'"/><text x="'+(L+sw*(s+e)/2).toFixed(1)+'" y="'+(T-14)+'" text-anchor="middle" fill="#e2be78" font-size="12" font-weight="800" letter-spacing="1" font-family="Manrope,sans-serif">'+esc(areaName(a).toUpperCase().replace("HANDLING THE ","").replace("HANDLING PROBLEMS AT WORK","WORK").replace("PERSONAL STABILITY AND RESILIENCE","STABILITY").replace("KNOW WHO TO TRUST","TRUST"))+'</text>'}
     [0,25,50,75,100].forEach(function(v){g+='<line x1="'+L+'" x2="'+(W-Rg)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="rgba(255,255,255,'+(v===50?.22:.09)+')"'+(v===50?' stroke-dasharray="5 5"':'')+'/><text x="'+(L-8)+'" y="'+(Y(v)+4)+'" text-anchor="end" fill="#a9b0c0" font-size="11" font-family="Manrope,sans-serif">'+v+'</text>'});
     var pts=R.traits.map(function(t,i){return X(i).toFixed(1)+","+Y(t.pct).toFixed(1)}).join(" ");
     g+='<polyline points="'+pts+'" fill="none" stroke="#e2be78" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>';
