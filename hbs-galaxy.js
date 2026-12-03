@@ -3,7 +3,7 @@
   const levels = [
     {en:"Inspired",hi:"प्रेरित"},
     {en:"Confident",hi:"आत्मविश्वासी"},
-    {en:"Neutral",hi:"तटस्थ"},
+    {en:"Disengaged",hi:"उदासीन"},
     {en:"Resistant",hi:"प्रतिरोधी"},
     {en:"Irritated",hi:"चिढ़ा हुआ"},
     {en:"Guarded",hi:"सतर्क"},
