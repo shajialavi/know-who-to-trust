@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070d1c">
+<title>Human Behaviour Spectrum | Foundation Galaxy</title>
+<meta name="description" content="Explore the ten levels of the Human Behaviour Spectrum by Clear Academy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hbs-galaxy.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">CA</span><span>CLEAR ACADEMY<small>KNOW WHO TO TRUST</small></span></a>
+  <div class="top-tag">FOUNDATION BRIDGE <span>आधार परिचय</span></div>
+</header>
+<main class="page-shell">
+  <section class="intro">
+    <div class="eyebrow"><span class="eyebrow-line"></span> THE HUMAN BEHAVIOUR SPECTRUM</div>
+    <h1>Explore the <em>10 levels</em><br><span class="hindi-title">मानव व्यवहार के 10 स्तर</span></h1>
+    <p class="intro-copy">A visual introduction to the ten levels. Select any orbit to highlight it and explore the sequence.</p>
+    <p class="intro-hindi" lang="hi">दस स्तरों का एक दृश्य परिचय। किसी भी स्तर को चुनें और इस क्रम को समझें।</p>
+  </section>
+  <section class="experience" aria-label="Human Behaviour Spectrum Galaxy">
+    <div class="galaxy-card">
+      <div class="galaxy-head"><div><span class="mini-label">THE HBS GALAXY</span><strong>Ten levels · One spectrum</strong><small lang="hi">दस स्तर · एक स्पेक्ट्रम</small></div><span class="live-indicator"><i></i> FOUNDATION VIEW</span></div>
+      <div class="galaxy-stage" id="galaxyStage">
+        <div class="space-glow glow-one"></div><div class="space-glow glow-two"></div>
+        <div class="starfield" aria-hidden="true"></div>
+        <div class="orbit-system" id="orbitSystem">
+          <div class="core-halo"></div><div class="core"><span>HBS</span><small>HUMAN<br>BEHAVIOUR</small><b lang="hi">मानव व्यवहार</b></div>
+          <div class="orbit orbit-10" data-level="10"></div><div class="orbit orbit-9" data-level="9"></div>
+          <div class="orbit orbit-8" data-level="8"></div><div class="orbit orbit-7" data-level="7"></div>
+          <div class="orbit orbit-6" data-level="6"></div><div class="orbit orbit-5" data-level="5"></div>
+          <div class="orbit orbit-4" data-level="4"></div><div class="orbit orbit-3" data-level="3"></div>
+          <div class="orbit orbit-2" data-level="2"></div><div class="orbit orbit-1" data-level="1"></div>
+          <div class="orbit-labels" id="orbitLabels"></div>
+        </div>
+        <div class="stage-caption"><span class="caption-dot"></span> SELECT A LEVEL TO EXPLORE <span lang="hi">· स्तर चुनें</span></div>
+      </div>
+      <div class="galaxy-foot"><span>01 — 10</span><span>ORIGINAL SEQUENCE PRESERVED · मूल क्रम सुरक्षित</span></div>
+    </div>
+    <aside class="level-panel">
+      <div class="panel-heading"><span class="mini-label">THE SEQUENCE</span><h2>Ten levels<br><span lang="hi">दस स्तर</span></h2><p>Choose a level to illuminate its orbit.</p></div>
+      <ol class="level-list" id="levelList" aria-label="Ten HBS levels"></ol>
+      <div class="selected-card" id="selectedCard" aria-live="polite">
+        <span class="mini-label">SELECTED LEVEL · चुना गया स्तर</span>
+        <div class="selected-number" id="selectedNumber">01</div>
+        <h3 id="selectedName">Inspired</h3>
+        <p id="selectedHindi" lang="hi">प्रेरित</p>
+      </div>
+      <button class="reset-button" id="resetView" type="button">View complete spectrum <span lang="hi">पूरा स्पेक्ट्रम देखें</span></button>
+    </aside>
+  </section>
+  <section class="principle">
+    <div class="principle-icon">✧</div>
+    <div><strong>Observe patterns. Avoid instant labels.</strong><p lang="hi">व्यवहार के पैटर्न को समझें। किसी एक घटना के आधार पर तुरंत निष्कर्ष न निकालें।</p></div>
+  </section>
+  <footer class="footer"><span>© Clear Academy · Shaji Alavi</span><span>HUMAN BEHAVIOUR SPECTRUM</span></footer>
+</main>
+<script src="hbs-galaxy.js"></script>
+</body>
+</html>
