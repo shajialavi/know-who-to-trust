@@ -35,6 +35,7 @@
     orbitLabel.type = "button";
     orbitLabel.className = "orbit-label";
     orbitLabel.style.top = (1 + index * 5) + "%";
+    orbitLabel.style.setProperty("--rise-angle", (-7 + index * 0.7) + "deg");
     orbitLabel.style.left = "50%";
     orbitLabel.innerHTML = String(n).padStart(2,"0") + " · " + level.en + "<span lang='hi'>" + level.hi + "</span>";
     orbitLabel.setAttribute("aria-label", "Select " + level.en + " / " + level.hi);
